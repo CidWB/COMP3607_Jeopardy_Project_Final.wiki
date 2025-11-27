@@ -45,3 +45,5 @@ This project is a Java-based multiplayer Jeopardy game simulation developed as p
 - **[Implementation](Implementation)** - Setup instructions and file format specifications
 - **[Test Summary](Test-Summary)** - Test suite overview and results
 - **[Demo Video](Demo-Video)** - Project demonstration and walkthrough
+- **[References](References)** - External resources and documentation used in the project
+- **[AI Tracking](AI-Tracking)** - Documentation of AI assistance and usage throughout the project
