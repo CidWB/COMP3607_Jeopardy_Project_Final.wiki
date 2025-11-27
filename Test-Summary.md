@@ -325,12 +325,12 @@ mvn test -Dtest=PlayerTest#testStateTransitions
 
 | Metric | Value |
 |--------|-------|
-| Total Tests | 150+ |
-| Passed | TBD |
-| Failed | TBD |
-| Skipped | TBD |
-| Success Rate | TBD |
-| Execution Time | TBD |
+| Total Tests | 219 |
+| Passed | 219 |
+| Failed | 0 |
+| Skipped | 0 |
+| Success Rate | 100% |
+| Execution Time | 14.822s |
 
 ### Test Coverage by Component
 
