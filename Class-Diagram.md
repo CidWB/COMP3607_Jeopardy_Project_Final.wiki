@@ -4,7 +4,7 @@
 
 > **Note**: This is a placeholder. Replace `class-diagram.png` with the actual UML class diagram image.
 
-![Jeopardy Game Class Diagram](class-diagram.png)
+![Jeopardy Game Class Diagram](ClassDiagram.png)
 
 ---
 
